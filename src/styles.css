@@ -604,6 +604,42 @@ select {
   color: var(--muted);
 }
 
+/* ───────────── Pop-up "e-mail copiado" ───────────── */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 16px) scale(0.96);
+  transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
+}
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+}
+.toast svg {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  padding: 4px;
+  border-radius: 50%;
+  background: var(--accent-2);
+  color: #0b0d14;
+  stroke-width: 2.6;
+}
+.toast-error { user-select: all; pointer-events: auto; }
+.toast-error svg { background: var(--accent); color: #fff; }
+
 /* ───────────── Paginação ───────────── */
 .pagination {
   display: flex;

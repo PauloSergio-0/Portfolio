@@ -65,6 +65,12 @@ export const ArrowIcon = (p) => (
   </svg>
 );
 
+export const CheckIcon = (p) => (
+  <svg {...base} width={16} height={16} {...p}>
+    <path d="M20 6 9 17l-5-5" />
+  </svg>
+);
+
 export const ChevronLeftIcon = (p) => (
   <svg {...base} width={16} height={16} {...p}>
     <path d="m15 18-6-6 6-6" />
