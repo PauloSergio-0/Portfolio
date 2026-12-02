@@ -65,6 +65,18 @@ export const ArrowIcon = (p) => (
   </svg>
 );
 
+export const ChevronLeftIcon = (p) => (
+  <svg {...base} width={16} height={16} {...p}>
+    <path d="m15 18-6-6 6-6" />
+  </svg>
+);
+
+export const ChevronRightIcon = (p) => (
+  <svg {...base} width={16} height={16} {...p}>
+    <path d="m9 18 6-6-6-6" />
+  </svg>
+);
+
 export const RefreshIcon = (p) => (
   <svg {...base} width={14} height={14} {...p}>
     <path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5" />

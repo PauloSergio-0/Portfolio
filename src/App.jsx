@@ -1,12 +1,14 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { config } from './config.js';
 import { useGithubData } from './hooks/useGithubData.js';
 import { useTheme } from './hooks/useTheme.js';
+import { usePageSize } from './hooks/usePageSize.js';
 import { analytics } from './lib/format.js';
 import { Profile } from './components/Profile.jsx';
 import { Filters } from './components/Filters.jsx';
 import { RepoCard } from './components/RepoCard.jsx';
 import { StatusBar } from './components/StatusBar.jsx';
+import { Pagination } from './components/Pagination.jsx';
 import { GithubIcon, MoonIcon, SunIcon } from './components/Icons.jsx';
 
 const INITIAL_FILTERS = { query: '', language: null, library: null, sort: 'updated' };
@@ -54,13 +56,32 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [repos, filters, q]);
 
+  const hasFilters = filters.query || filters.language || filters.library;
+  const showFeatured = !hasFilters && filters.sort === 'updated';
+
+  // ── Paginação: a 1ª página tem o card em destaque, as demais não
+  const { gridRef, firstPageSize, pageSize } = usePageSize(showFeatured);
+  const [page, setPage] = useState(1);
+  const totalPages =
+    visible.length <= firstPageSize ? 1 : 1 + Math.ceil((visible.length - firstPageSize) / pageSize);
+  const currentPage = Math.min(page, totalPages);
+  const start = currentPage === 1 ? 0 : firstPageSize + (currentPage - 2) * pageSize;
+  const pageRepos = visible.slice(start, start + (currentPage === 1 ? firstPageSize : pageSize));
+
+  // Filtro/busca/ordenação novos → volta para a 1ª página
+  useEffect(() => setPage(1), [filters]);
+
+  const goToPage = (p) => {
+    setPage(p);
+    analytics('pagina_projetos', { event_category: 'navegacao', event_label: String(p) });
+    document.getElementById('projetos')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
   const onTagClick = (key, value) => {
     setFilters((f) => ({ ...f, [key]: f[key] === value ? null : value }));
     analytics('filtro_tag', { event_category: 'filtro', event_label: `${key}:${value}` });
     document.getElementById('projetos')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
-
-  const hasFilters = filters.query || filters.language || filters.library;
 
   return (
     <>
@@ -87,7 +108,10 @@ export default function App() {
         <div id="projetos" className="section-head">
           <h2>Projetos</h2>
           <p>
-            {visible.length} de {repos.length} publicações
+            {totalPages > 1
+              ? `${start + 1}–${start + pageRepos.length} de ${visible.length}`
+              : `${visible.length} de ${repos.length}`}{' '}
+            publicações
             {hasFilters && (
               <button className="link-btn" onClick={() => setFilters(INITIAL_FILTERS)}>
                 Limpar filtros
@@ -99,17 +123,20 @@ export default function App() {
         <Filters languages={languages} libraries={libraries} filters={filters} setFilters={setFilters} />
 
         {visible.length ? (
-          <div className="grid">
-            {visible.map((repo, i) => (
-              <RepoCard
-                key={repo.id}
-                repo={repo}
-                featured={i === 0 && !hasFilters && filters.sort === 'updated'}
-                onTagClick={onTagClick}
-                style={{ animationDelay: `${Math.min(i, 12) * 40}ms` }}
-              />
-            ))}
-          </div>
+          <>
+            <div className="grid" ref={gridRef} key={currentPage}>
+              {pageRepos.map((repo, i) => (
+                <RepoCard
+                  key={repo.id}
+                  repo={repo}
+                  featured={currentPage === 1 && i === 0 && showFeatured}
+                  onTagClick={onTagClick}
+                  style={{ animationDelay: `${Math.min(i, 12) * 40}ms` }}
+                />
+              ))}
+            </div>
+            <Pagination page={currentPage} totalPages={totalPages} onChange={goToPage} />
+          </>
         ) : (
           <div className="empty glass">
             <p>Nenhum projeto encontrado com esses filtros.</p>
