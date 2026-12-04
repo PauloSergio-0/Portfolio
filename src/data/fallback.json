@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T14:56:41.149Z",
+  "generatedAt": "2026-12-04T06:42:04.218Z",
   "profile": {
     "login": "PauloSergio-0",
     "name": "Paulo Sérgio",
-    "bio": "Full-stack developer | Data Analyst | Studying at Estácio University | Check out my projects 👇",
+    "bio": "Full-stack developer | Data Analyst |  Check out my projects 👇",
     "avatarUrl": "https://avatars.githubusercontent.com/u/125888492?v=4",
     "htmlUrl": "https://github.com/PauloSergio-0",
     "publicRepos": 51,
@@ -28,7 +28,27 @@
       "fork": false,
       "archived": false,
       "createdAt": "2026-11-22T21:40:12Z",
-      "updatedAt": "2026-12-02T01:02:37Z"
+      "updatedAt": "2026-12-04T02:51:01Z"
+    },
+    {
+      "id": 969582371,
+      "name": "Portfolio",
+      "title": "Portfolio",
+      "description": "This repository serves as my professional portfolio, demonstrating my skills, projects, and experience with various technologies.",
+      "excerpt": "Meu portfólio profissional em formato de blog: cada repositório público do GitHub vira uma \"publicação\" em um card de vidro fosco.",
+      "url": "https://github.com/PauloSergio-0/Portfolio",
+      "homepage": "https://portfolio-vercel-xi-five.vercel.app/",
+      "language": "JavaScript",
+      "topics": [],
+      "libraries": [
+        "React"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2025-04-20T13:35:34Z",
+      "updatedAt": "2026-12-02T15:39:32Z"
     },
     {
       "id": 1462817788,
@@ -295,24 +315,6 @@
       "archived": false,
       "createdAt": "2025-05-20T19:37:58Z",
       "updatedAt": "2025-06-24T14:26:47Z"
-    },
-    {
-      "id": 969582371,
-      "name": "Portfolio",
-      "title": "Portfolio",
-      "description": "This repository serves as my professional portfolio, demonstrating my skills, projects, and experience with various technologies.",
-      "excerpt": "",
-      "url": "https://github.com/PauloSergio-0/Portfolio",
-      "homepage": "https://portfolio-vercel-xi-five.vercel.app/",
-      "language": "HTML",
-      "topics": [],
-      "libraries": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2025-04-20T13:35:34Z",
-      "updatedAt": "2025-05-29T11:36:20Z"
     },
     {
       "id": 982055418,
