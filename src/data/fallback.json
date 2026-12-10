@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:30:36.799Z",
+  "generatedAt": "2026-12-10T22:20:09.783Z",
   "profile": {
     "login": "PauloSergio-0",
     "name": "Paulo Sérgio",
@@ -10,6 +10,26 @@
     "followers": 5
   },
   "repos": [
+    {
+      "id": 969582371,
+      "name": "Portfolio",
+      "title": "Portfolio",
+      "description": "This repository serves as my professional portfolio, demonstrating my skills, projects, and experience with various technologies.",
+      "excerpt": "Meu portfólio profissional em formato de blog: cada repositório público do GitHub vira uma \"publicação\" em um card de vidro fosco.",
+      "url": "https://github.com/PauloSergio-0/Portfolio",
+      "homepage": "https://portfolio-vercel-xi-five.vercel.app/",
+      "language": "JavaScript",
+      "topics": [],
+      "libraries": [
+        "React"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2025-04-20T13:35:34Z",
+      "updatedAt": "2026-12-09T20:30:37Z"
+    },
     {
       "id": 1468013103,
       "name": "fastApi-refresher",
@@ -30,26 +50,6 @@
       "archived": false,
       "createdAt": "2026-11-22T21:40:12Z",
       "updatedAt": "2026-12-09T16:04:06Z"
-    },
-    {
-      "id": 969582371,
-      "name": "Portfolio",
-      "title": "Portfolio",
-      "description": "This repository serves as my professional portfolio, demonstrating my skills, projects, and experience with various technologies.",
-      "excerpt": "Meu portfólio profissional em formato de blog: cada repositório público do GitHub vira uma \"publicação\" em um card de vidro fosco.",
-      "url": "https://github.com/PauloSergio-0/Portfolio",
-      "homepage": "https://portfolio-vercel-xi-five.vercel.app/",
-      "language": "JavaScript",
-      "topics": [],
-      "libraries": [
-        "React"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2025-04-20T13:35:34Z",
-      "updatedAt": "2026-12-08T18:01:26Z"
     },
     {
       "id": 1462817788,
