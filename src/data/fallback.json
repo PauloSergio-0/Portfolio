@@ -1,15 +1,35 @@
 {
-  "generatedAt": "2026-12-15T01:17:45.593Z",
+  "generatedAt": "2026-12-16T02:09:38.041Z",
   "profile": {
     "login": "PauloSergio-0",
     "name": "Paulo Sérgio",
     "bio": "Full-stack developer | Data Analyst |  Check out my projects 👇",
     "avatarUrl": "https://avatars.githubusercontent.com/u/125888492?v=4",
     "htmlUrl": "https://github.com/PauloSergio-0",
-    "publicRepos": 51,
+    "publicRepos": 52,
     "followers": 5
   },
   "repos": [
+    {
+      "id": 1498359536,
+      "name": "react-Arts",
+      "title": "react Arts",
+      "description": "",
+      "excerpt": "Catálogo de artes animadas feitas em React. Os quadros passam em um carrossel infinito; ao clicar em um, a arte abre em tela cheia. Lá dá para ampliar até 10 vezes e ver os símbolos de perto (pinça, roda do mouse ou botões) e congelar o movimento. A tecla F liga o modo foco:…",
+      "url": "https://github.com/PauloSergio-0/react-Arts",
+      "homepage": "https://react-arts.vercel.app/",
+      "language": "JavaScript",
+      "topics": [],
+      "libraries": [
+        "React"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-12-15T21:02:57Z",
+      "updatedAt": "2026-12-15T23:08:15Z"
+    },
     {
       "id": 1468013103,
       "name": "fastApi-refresher",
@@ -29,7 +49,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2026-11-22T21:40:12Z",
-      "updatedAt": "2026-12-14T16:05:44Z"
+      "updatedAt": "2026-12-15T16:00:49Z"
     },
     {
       "id": 969582371,
@@ -49,7 +69,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2025-04-20T13:35:34Z",
-      "updatedAt": "2026-12-13T21:14:47Z"
+      "updatedAt": "2026-12-15T01:17:46Z"
     },
     {
       "id": 1462817788,
