@@ -1,15 +1,35 @@
 {
-  "generatedAt": "2026-12-17T12:46:26.756Z",
+  "generatedAt": "2026-12-18T12:25:59.214Z",
   "profile": {
     "login": "PauloSergio-0",
     "name": "Paulo Sérgio",
     "bio": "Full-stack developer | Data Analyst |  Check out my projects 👇",
     "avatarUrl": "https://avatars.githubusercontent.com/u/125888492?v=4",
     "htmlUrl": "https://github.com/PauloSergio-0",
-    "publicRepos": 52,
+    "publicRepos": 53,
     "followers": 5
   },
   "repos": [
+    {
+      "id": 1501943881,
+      "name": "Relatorio-PDF-dashboard",
+      "title": "Relatorio PDF dashboard",
+      "description": "",
+      "excerpt": "Página React que recebe os números do painel Atendimentos ELO, monta o PDF no navegador e oferece o download. Hoje gera o relatório de Eleitores sem Biometria.",
+      "url": "https://github.com/PauloSergio-0/Relatorio-PDF-dashboard",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [],
+      "libraries": [
+        "React"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-12-18T11:29:43Z",
+      "updatedAt": "2026-12-18T11:36:38Z"
+    },
     {
       "id": 969582371,
       "name": "Portfolio",
@@ -28,7 +48,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2025-04-20T13:35:34Z",
-      "updatedAt": "2026-12-16T16:59:13Z"
+      "updatedAt": "2026-12-17T12:46:27Z"
     },
     {
       "id": 1498359536,
