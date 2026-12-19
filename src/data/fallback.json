@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:25:59.214Z",
+  "generatedAt": "2026-12-19T11:48:07.321Z",
   "profile": {
     "login": "PauloSergio-0",
     "name": "Paulo Sérgio",
@@ -17,7 +17,7 @@
       "description": "",
       "excerpt": "Página React que recebe os números do painel Atendimentos ELO, monta o PDF no navegador e oferece o download. Hoje gera o relatório de Eleitores sem Biometria.",
       "url": "https://github.com/PauloSergio-0/Relatorio-PDF-dashboard",
-      "homepage": "",
+      "homepage": "https://paulosergio-0.github.io/Relatorio-PDF-dashboard/",
       "language": "TypeScript",
       "topics": [],
       "libraries": [
@@ -28,7 +28,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2026-12-18T11:29:43Z",
-      "updatedAt": "2026-12-18T11:36:38Z"
+      "updatedAt": "2026-12-18T12:33:13Z"
     },
     {
       "id": 969582371,
@@ -48,7 +48,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2025-04-20T13:35:34Z",
-      "updatedAt": "2026-12-17T12:46:27Z"
+      "updatedAt": "2026-12-18T12:26:00Z"
     },
     {
       "id": 1498359536,
