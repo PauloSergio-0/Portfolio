@@ -1,15 +1,36 @@
 {
-  "generatedAt": "2026-12-30T13:58:30.225Z",
+  "generatedAt": "2026-12-31T14:14:35.088Z",
   "profile": {
     "login": "PauloSergio-0",
     "name": "Paulo Sérgio",
     "bio": "Full-stack developer | Data Analyst |  Check out my projects 👇",
     "avatarUrl": "https://avatars.githubusercontent.com/u/125888492?v=4",
     "htmlUrl": "https://github.com/PauloSergio-0",
-    "publicRepos": 54,
+    "publicRepos": 53,
     "followers": 6
   },
   "repos": [
+    {
+      "id": 1468013103,
+      "name": "fastApi-refresher",
+      "title": "fastApi refresher",
+      "description": "",
+      "excerpt": "",
+      "url": "https://github.com/PauloSergio-0/fastApi-refresher",
+      "homepage": "",
+      "language": "Python",
+      "topics": [],
+      "libraries": [
+        "FastAPI",
+        "SQLAlchemy"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-11-22T21:40:12Z",
+      "updatedAt": "2026-12-31T01:15:07Z"
+    },
     {
       "id": 969582371,
       "name": "Portfolio",
@@ -28,25 +49,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2025-04-20T13:35:34Z",
-      "updatedAt": "2026-12-29T14:51:34Z"
-    },
-    {
-      "id": 1511880554,
-      "name": "iron-password",
-      "title": "iron password",
-      "description": "",
-      "excerpt": "Gerenciador de senhas para Android e Windows que guarda tudo só no aparelho, criptografado, sem usar a internet. No Android, o app nem tem essa permissão.",
-      "url": "https://github.com/PauloSergio-0/iron-password",
-      "homepage": "",
-      "language": "Kotlin",
-      "topics": [],
-      "libraries": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-12-25T22:41:03Z",
-      "updatedAt": "2026-12-27T23:29:34Z"
+      "updatedAt": "2026-12-30T13:58:31Z"
     },
     {
       "id": 1501943881,
@@ -87,27 +90,6 @@
       "archived": false,
       "createdAt": "2026-12-15T21:02:57Z",
       "updatedAt": "2026-12-15T23:08:15Z"
-    },
-    {
-      "id": 1468013103,
-      "name": "fastApi-refresher",
-      "title": "fastApi refresher",
-      "description": "",
-      "excerpt": "",
-      "url": "https://github.com/PauloSergio-0/fastApi-refresher",
-      "homepage": "",
-      "language": "Python",
-      "topics": [],
-      "libraries": [
-        "FastAPI",
-        "Pydantic"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-11-22T21:40:12Z",
-      "updatedAt": "2026-12-15T16:00:49Z"
     },
     {
       "id": 1462817788,
